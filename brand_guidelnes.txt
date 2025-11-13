@@ -1,0 +1,294 @@
+Absolutely — here’s a **fully humanised**, **Tinder-inspired**, **design-ready**, and **brand-consistent** landing page package for RainesDev.ai — including **color palette, typography, layout principles, UI tone**, and **component guidelines**.
+
+This is everything your designer or Webflow developer needs to build the page seamlessly.
+
+---
+
+# 🎨 **RainesDev.ai — Color Scheme & Design Guidelines (Extended Landing Page Package)**
+
+Below is a system that matches your current brand while giving it a modern, warm, swipe-friendly feel — similar to Tinder’s playful UX but elevated for a professional AI service.
+
+---
+
+# ⭐ **1. Primary Color Palette (Brand-Aligned)**
+
+### **Primary (Raines Blue)**
+
+* **Hex:** `#2A4AF5`
+* Bold, confident, technical, premium — aligns with the existing RainesDev.ai identity.
+
+### **Secondary (Deep Navy / Off-Black)**
+
+* **Hex:** `#0C0F1A`
+* Used for hero text, card backgrounds, depth.
+
+### **Accent Colors (Agent Personalities)**
+
+These match each agent’s energy while preserving sophistication:
+
+| Agent                      | Color Name | Hex         | Use                                     |
+| -------------------------- | ---------- | ----------- | --------------------------------------- |
+| **Sophia (HR Agent)**      | Warm Coral | **#FF6F61** | Action buttons, avatar ring, status dot |
+| **Ava (Healthcare Agent)** | Soft Mint  | **#4AD7B7** | Highlights, icons, card accents         |
+| **Maya (Legal Agent)**     | Amber Gold | **#F4B547** | Headings, badges, subtle highlights     |
+
+### **Neutral Palette**
+
+* **Light Gray:** `#EDEFF4`
+* **Medium Gray:** `#9CA3AF`
+* **Card Gray:** `#1A1D27`
+* **White:** `#FFFFFF`
+
+---
+
+# ⭐ **2. Typography System**
+
+Use modern, smooth sans-serifs like your current brand.
+
+### **Primary Font**
+
+**Inter / SF Pro Display / Poppins**
+(Clean, neutral, high legibility)
+
+### **Weights**
+
+* Headings: **600–700**
+* Subheadings: **500**
+* Body: **400**
+* Buttons: **600**
+
+### **Tone:**
+
+Human, warm, conversational — no jargon.
+Short sentences. Lots of white space.
+Think **Tinder meets Sunday newsletter**.
+
+---
+
+# ⭐ **3. Layout Style (Tinder-inspired)**
+
+### **Overall Feel**
+
+* Swipeable **profile-card layout**
+* Playful but professional
+* Floating card shadows
+* Rounded corners (12–16px)
+* Subtle gradients
+* Strong personality per card
+
+### **Card Design Specs**
+
+* **Width:** 420–480px
+* **Corner Radius:** 16px
+* **Shadow:** `0px 12px 32px rgba(0,0,0,0.3)`
+* **Background:** `#1A1D27` (dark card)
+* **Border:** 1px solid `#2A2E3A`
+* **Avatar Ring:** agent-specific accent color
+* **Buttons:** Wide, pill-shaped, soft shadows
+
+### **Swipe Indicator Zones**
+
+Optional but recommended:
+
+* **Left Fade:** Soft red (`rgba(255,111,97,0.1)`)
+* **Right Fade:** Soft green (`rgba(74,215,183,0.1)`)
+
+---
+
+# ⭐ **4. Tone & Voice Guidelines**
+
+### **Brand personality:**
+
+* Warm
+* Human
+* Approachable
+* High-trust
+* Premium but not stiff
+* Helpful, not hypey
+
+### **Avoid:**
+
+❌ “Revolutionary” buzzwords
+❌ Corporate jargon
+❌ Overly technical language
+
+### **Aim for:**
+
+✔ Natural
+✔ Conversational
+✔ Emotional benefits
+✔ Agent-as-a-person storytelling
+
+---
+
+# ⭐ **5. Full Humanised Content + Design Integration**
+
+Below is the updated landing page with the design system embedded:
+
+---
+
+# 🎉 **Landing Page Structure (with brand + design styling)**
+
+---
+
+## **✨ Hero Section**
+
+**Background:** Dark gradient
+`linear-gradient(to bottom, #0C0F1A 0%, #111422 100%)`
+
+**Headline (White, 48–56px, Semi-Bold):**
+
+### Meet Sophia, Ava & Maya.
+
+Your new AI teammates — human-friendly, dependable, always on.
+
+**Subheadline (Gray 300):**
+They handle the repetitive work so your team can focus on the meaningful work.
+
+**Button:**
+
+* Color: **Raines Blue** `#2A4AF5`
+* Radius: **999px**
+* Shadow: Soft glow
+* Text: **Join the Waitlist**
+
+---
+
+# ❤️ **Profile Card 1 — SOPHIA (HR Agent)**
+
+**Card Background:** `#1A1D27`
+**Accent:** Warm Coral `#FF6F61`
+
+**Title:**
+
+### Sophia
+
+*Your People Operations Partner*
+
+**Tagline:**
+*“I handle the small tasks that steal your team’s big energy.”*
+
+**Bio (Humanised):**
+Sophia is thoughtful, organized, and incredibly patient.
+She helps HR teams breathe easier by handling the tasks that pile up — screening resumes, scheduling interviews, onboarding new hires, and answering late-night HR questions.
+
+She brings calm to your workflows so your people can do their best work.
+
+**Capabilities:**
+✔ Resume reviews
+✔ Interview coordination
+✔ HR FAQs
+✔ PTO + benefits
+✔ Onboarding flows
+
+**CTA (Accent Coral Button):**
+💙 **Meet Sophia (Coming Soon)**
+
+---
+
+# 💚 **Profile Card 2 — AVA (Healthcare Agent)**
+
+**Accent:** Soft Mint `#4AD7B7`
+
+**Title:**
+
+### Ava
+
+*Your Calm in the Healthcare Chaos*
+
+**Tagline:**
+*“I help your team care for patients — not paperwork.”*
+
+**Bio:**
+Ava brings gentle order to complex healthcare environments.
+She manages scheduling, intake, insurance checks, claims and documentation — with the patience and precision your team deserves.
+
+She makes operations smoother, so your staff can be fully present with patients.
+
+**Capabilities:**
+✔ Scheduling
+✔ Intake & reminders
+✔ Insurance verification
+✔ Claims support
+✔ EMR/EHR documentation
+
+**CTA (Mint Button):**
+💚 **Meet Ava (Coming Soon)**
+
+---
+
+# 🧡 **Profile Card 3 — MAYA (Legal Agent)**
+
+**Accent:** Amber Gold `#F4B547`
+
+**Title:**
+
+### Maya
+
+*Your Legal Research & Drafting Expert*
+
+**Tagline:**
+*“Give me the details — I’ll give you clarity.”*
+
+**Bio:**
+Maya reads, organizes, summarizes, and drafts faster than any human associate — without losing nuance. She supports lawyers with research, documentation, timelines, client intake and everything that keeps a firm moving forward.
+
+She gives you time back — and peace of mind.
+
+**Capabilities:**
+✔ Research summaries
+✔ Drafting & redlining
+✔ Client intake
+✔ Case workflows
+✔ Billing automation
+
+**CTA (Gold Button):**
+🧡 **Meet Maya (Coming Soon)**
+
+---
+
+# ⭐ **Waitlist Section**
+
+**Headline:**
+
+### Be the First to Welcome Them to Your Team
+
+**Button:**
+👉 **Join the Waitlist**
+
+**Subtext:**
+Early access members get exclusive onboarding support & early pricing.
+
+---
+
+# 🔧 **6. Final Design Notes**
+
+### **Spacing**
+
+* Large breathing space
+* 40–64px section padding
+* 16–24px spacing inside cards
+* Lots of air around text
+
+### **Icons**
+
+Line icons, minimal, rounded corners, no sharp edges.
+
+### **Illustration Style**
+
+Optional:
+
+* Soft 3D gradients
+* Abstract feminine silhouettes
+* Gentle “agent avatar” circles using accent colors
+
+### **Buttons**
+
+* Fully rounded
+* Light shadow
+* Hover state: subtle brightness increase
+
+### **Interaction**
+
+* Slight card tilt on hover (like Tinder motion)
+* Soft swipe animation in mobile view
