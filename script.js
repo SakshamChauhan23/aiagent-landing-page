@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
     initSmoothScroll();
     initNavButtons();
+    initCapabilitiesTabs();
+    initAutoTabSwitching();
 });
 
 // ====================================
@@ -271,9 +273,82 @@ function debounce(func, wait) {
 }
 
 // ====================================
+// Capabilities Tab Switching
+// ====================================
+
+let autoSwitchInterval = null;
+
+function initCapabilitiesTabs() {
+    const tabs = document.querySelectorAll('.agent-tab');
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            // Stop auto-switching when user manually clicks
+            stopAutoSwitch();
+
+            const tabName = tab.dataset.tab;
+            switchToTab(tabName);
+        });
+    });
+}
+
+function switchToTab(tabName) {
+    // Update active tab
+    document.querySelectorAll('.agent-tab').forEach(t => {
+        t.classList.remove('active');
+    });
+    document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+
+    // Update active panel
+    document.querySelectorAll('.capability-panel').forEach(p => {
+        p.classList.remove('active');
+    });
+    document.querySelector(`[data-panel="${tabName}"]`).classList.add('active');
+}
+
+// ====================================
+// Auto Tab Switching
+// ====================================
+
+function initAutoTabSwitching() {
+    const tabs = ['sophia', 'ava', 'maya'];
+    let currentIndex = 0;
+
+    // Auto-switch every 8 seconds
+    autoSwitchInterval = setInterval(() => {
+        currentIndex = (currentIndex + 1) % tabs.length;
+        switchToTab(tabs[currentIndex]);
+    }, 8000);
+
+    // Stop auto-switching when user scrolls to capabilities section and interacts
+    const capabilitiesSection = document.querySelector('.capabilities-section');
+    if (capabilitiesSection) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) {
+                    // Restart auto-switch when section is not visible
+                    if (!autoSwitchInterval) {
+                        initAutoTabSwitching();
+                    }
+                }
+            });
+        }, { threshold: 0.5 });
+
+        observer.observe(capabilitiesSection);
+    }
+}
+
+function stopAutoSwitch() {
+    if (autoSwitchInterval) {
+        clearInterval(autoSwitchInterval);
+        autoSwitchInterval = null;
+    }
+}
+
+// ====================================
 // Easter Egg: Console Message
 // ====================================
 
-console.log('%c👋 Welcome to RainesDev.ai', 'font-size: 20px; font-weight: bold; color: #2A4AF5;');
+console.log('%c👋 Welcome to RainesDev.ai', 'font-size: 20px; font-weight: bold; color: #51FF00;');
 console.log('%cInterested in joining our team or learning more about our AI agents?', 'font-size: 14px; color: #9CA3AF;');
-console.log('%cReach out to us!', 'font-size: 14px; color: #4AD7B7;');
+console.log('%cReach out to us!', 'font-size: 14px; color: #51FF00;');
